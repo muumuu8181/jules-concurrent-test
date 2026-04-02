@@ -1,0 +1,10 @@
+export declare function add(a: number, b: number): number;
+export declare function subtract(a: number, b: number): number;
+export declare function multiply(a: number, b: number): number;
+export declare function divide(a: number, b: number): number;
+export declare function capitalize(str: string): string;
+export declare function reverse(str: string): string;
+export declare function isPalindrome(str: string): boolean;
+export declare function fibonacci(n: number): number;
+export declare function factorial(n: number): number;
+export declare function flatten(arr: any[]): any[];
