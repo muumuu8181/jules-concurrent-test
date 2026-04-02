@@ -1,0 +1,12 @@
+{
+  "name": "jules-concurrent-test",
+  "version": "1.0.0",
+  "description": "Jules concurrent task limit test",
+  "main": "src/utils.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
